@@ -13,22 +13,6 @@ The project includes a beautiful and interactive Gradio interface for real-time 
 
 ---
 
-# 📂 Project Structure
-📁 Internship-Feedback-Sentiment-Analysis
-│
-├── 📄 app.py                     # Main Gradio app
-├── 📄 requirements.txt           # Python dependencies
-├── 📄 README.md                  # Project documentation
-├── 📁 distilbert_sentiment_model # Saved DistilBERT model + tokenizer
-│   ├── config.json
-│   ├── pytorch_model.bin
-│   ├── tokenizer_config.json
-│   ├── vocab.txt
-│
-└── 📄 Analysics_Model.ipynb      # Model training notebook
-
----
-
 # 🚀 Installation & Setup
 - 1️⃣ Clone the repository
 git clone https://github.com/your-username/Internship-Feedback-Sentiment-Analysis.git
@@ -108,7 +92,7 @@ This project is licensed under the MIT License - you are free to use, modify, an
 
 ---
 
-# Auther
-- Hamad Ali
-- @Internee.pK
+# 👨‍💻 Author
+HamadAli939
+Data Analyst Intern @ Internee.pk
 
